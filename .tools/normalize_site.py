@@ -12,6 +12,8 @@ Run from the project root:
 from __future__ import annotations
 import os, re, sys, pathlib
 
+import utils.transport
+import utils.session
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 # ---------------------------------------------------------------------------
